@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BINN HUB | Cyber WhatsApp Security</title>
+
+  <!-- PAKAI CSS KAMU YANG SUDAH ADA -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<nav class="navbar">
+  <div class="logo">BINN HUB</div>
+  <div class="status">SYSTEM ONLINE</div>
+</nav>
+
+<main class="main">
+  <section class="panel" id="panel">
+    <h1 id="typing"></h1>
+
+    <div class="terminal">
+      &gt; Cyber Security WhatsApp Control System<br>
+      &gt; Secure • Encrypted • Verified
+    </div>
+
+    <!-- INPUT OPSIONAL -->
+    <input
+      type="text"
+      id="phone"
+      placeholder="+62xxxxxxxxxx (opsional)"
+    >
+
+    <div class="buttons">
+      <button class="ban" onclick="sendBan()">BAN</button>
+      <button class="unban" onclick="sendUnban()">UNBAN</button>
+    </div>
+  </section>
+</main>
+
+<audio id="boot" src="https://assets.mixkit.co/sfx/preview/mixkit-tech-click-1141.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
